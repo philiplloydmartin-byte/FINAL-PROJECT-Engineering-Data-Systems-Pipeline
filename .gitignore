@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Output files (graphs, animations, etc.)
+outputs/
+*.mp4
+*.gif
+*.html
+*.png
+*.jpg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# VS Code settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dataset (optional - remove this line if you want to upload solar.csv)
+# solar.csv
